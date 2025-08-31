@@ -1,0 +1,39 @@
+
+2025-08-31 13:03:03.308 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: enter
+2025-08-31 13:03:07.212 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: 
+2025-08-31 13:03:13.469 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: ctrl_l
+2025-08-31 13:03:13.624 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: 
+2025-08-31 13:03:16.789 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: enter
+2025-08-31 13:03:18.329 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: ctrl_l
+2025-08-31 13:03:18.517 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: 
+2025-08-31 13:03:20.401 - [cmd.exe] - [Select C:\Windows\System32\cmd.exe - python  main.] - Key: ctrl_l
+2025-08-31 13:03:20.535 - [cmd.exe] - [Select C:\Windows\System32\cmd.exe - python  main.] - Key: 
+2025-08-31 13:07:03.651 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: d
+2025-08-31 13:07:12.126 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: a
+2025-08-31 13:07:12.335 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: k
+2025-08-31 13:07:13.841 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:14.257 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: a
+2025-08-31 13:07:14.397 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: b
+2025-08-31 13:07:14.689 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: c
+2025-08-31 13:07:15.049 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: d
+2025-08-31 13:07:26.655 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.158 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.215 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.218 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.248 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.279 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.315 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.344 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.374 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.405 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.436 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.465 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.495 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.525 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: backspace
+2025-08-31 13:07:27.965 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: f
+2025-08-31 13:07:28.150 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: a
+2025-08-31 13:07:28.302 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: c
+2025-08-31 13:07:28.423 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: e
+2025-08-31 13:07:29.350 - [msedge.exe] - [New tab and 6 more pages - Profile 1 - Microsoft​ ] - Key: enter
+2025-08-31 13:07:46.298 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: ctrl_l
+2025-08-31 13:07:46.572 - [cmd.exe] - [C:\Windows\System32\cmd.exe - python  main.py ] - Key: 
